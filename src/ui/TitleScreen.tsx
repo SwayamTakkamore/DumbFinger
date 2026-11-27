@@ -90,7 +90,7 @@ export function TitleScreen({ skin, totalStars, continueLevel, muted, onPlay, on
     <div className="title-screen">
       <canvas ref={canvasRef} className="title-canvas" aria-hidden="true" />
       <header className="top-bar">
-        <div className="brand-mark"><span className="brand-dot" /> FINGERVERSE</div>
+        <div className="brand-mark"><span className="brand-dot" /> DUMBFINGER</div>
         <div className="top-actions">
           <span className="star-total"><Sparkles size={15} /> {totalStars} / {MAX_STARS}</span>
           <button className="icon-btn" onClick={onToggleMute} aria-label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Unmute' : 'Mute'}>

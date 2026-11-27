@@ -1,5 +1,5 @@
 /**
- * FINGERVERSE core domain types.
+ * DumbFinger core domain types.
  * Everything in the game is described in terms of a single finger interacting
  * with a stage. These types are shared by engines, renderer and UI.
  */

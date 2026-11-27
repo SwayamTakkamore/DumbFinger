@@ -4,7 +4,7 @@ import App from './App'
 import './styles.css'
 
 const root = document.getElementById('root')
-if (!root) throw new Error('FINGERVERSE could not find #root')
+if (!root) throw new Error('DumbFinger could not find #root')
 
 createRoot(root).render(
   <StrictMode>
